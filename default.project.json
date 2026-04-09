@@ -1,0 +1,21 @@
+{
+    "name": "coin-game",
+    "servePort": 34872,
+    "tree": {
+        "$className": "DataModel",
+        "Workspace": {
+            "$path": "src/workspace"
+        },
+        "ReplicatedStorage": {
+            "$path": "src/shared"
+        },
+        "ServerScriptService": {
+            "$path": "src/server"
+        },
+        "StarterPlayer": {
+            "StarterPlayerScripts": {
+                "$path": "src/client"
+            }
+        }
+    }
+}
